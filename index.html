@@ -5,6 +5,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Christian de Andrade | Software Engineer</title>
+
+    <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+
     <style>
         /* Reset e Fontes */
         :root {
@@ -14,8 +17,12 @@
             --text-secondary: #94a3b8;
             --accent-color: #38bdf8;
             /* Azul Tech */
+
+            /* Cores Oficiais das Tecnologias */
             --java-color: #f89820;
-            --python-color: #306998;
+            --python-color: #3776ab;
+            --spring-color: #6db33f;
+            --docker-color: #2496ed;
         }
 
         body {
@@ -92,22 +99,62 @@
 
         .tag {
             background-color: rgba(255, 255, 255, 0.05);
-            padding: 6px 12px;
+            padding: 8px 14px;
+            /* Aumentei um pouco para caber os ícones */
             border-radius: 20px;
-            font-size: 0.8rem;
+            font-size: 0.85rem;
             color: var(--text-secondary);
             border: 1px solid rgba(255, 255, 255, 0.1);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            /* Espaço entre ícone e texto */
+            transition: all 0.2s;
+        }
+
+        /* Efeito Hover nas Tags */
+        .tag:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+            color: #fff;
+        }
+
+        /* Cores Específicas das Tags */
+        .tag.java i {
+            color: var(--java-color);
+            font-size: 1.1em;
         }
 
         .tag.java {
-            color: var(--java-color);
             border-color: rgba(248, 152, 32, 0.2);
         }
 
-        .tag.python {
+        .tag.python i {
             color: var(--python-color);
-            border-color: rgba(48, 105, 152, 0.2);
+            font-size: 1.1em;
         }
+
+        .tag.python {
+            border-color: rgba(55, 118, 171, 0.2);
+        }
+
+        .tag.spring i {
+            color: var(--spring-color);
+            font-size: 1.1em;
+        }
+
+        .tag.spring {
+            border-color: rgba(109, 179, 63, 0.2);
+        }
+
+        .tag.docker i {
+            color: var(--docker-color);
+            font-size: 1.2em;
+        }
+
+        .tag.docker {
+            border-color: rgba(36, 150, 237, 0.2);
+        }
+
 
         /* Botões de Link */
         .links {
@@ -129,6 +176,11 @@
             border: 1px solid rgba(255, 255, 255, 0.1);
             transition: all 0.2s;
             font-weight: 500;
+        }
+
+        .btn i {
+            font-size: 1.2rem;
+            /* Tamanho dos ícones nos botões */
         }
 
         .btn:hover {
@@ -173,21 +225,29 @@
         </p>
 
         <div class="tech-stack">
-            <span class="tag java">☕ Java</span>
-            <span class="tag python">🐍 Python</span>
-            <span class="tag">Spring Boot</span>
-            <span class="tag">Docker</span>
+            <span class="tag java">
+                <i class="devicon-java-plain"></i> Java
+            </span>
+            <span class="tag python">
+                <i class="devicon-python-plain"></i> Python
+            </span>
+            <span class="tag spring">
+                <i class="devicon-spring-original"></i> Spring Boot
+            </span>
+            <span class="tag docker">
+                <i class="devicon-docker-plain"></i> Docker
+            </span>
         </div>
 
         <div class="links">
             <a href="mailto:christian@krdevs.com" class="btn primary">
-                Entrar em Contato
+                <i class="devicon-google-plain"></i> Entrar em Contato
             </a>
-            <a href="https://github.com" target="_blank" class="btn">
-                GitHub
+            <a href="https://github.com/christiandrades" target="_blank" class="btn">
+                <i class="devicon-github-original"></i> GitHub
             </a>
-            <a href="https://linkedin.com" target="_blank" class="btn">
-                LinkedIn
+            <a href="https://www.linkedin.com/in/christiandrades" target="_blank" class="btn">
+                <i class="devicon-linkedin-plain"></i> LinkedIn
             </a>
         </div>
 
