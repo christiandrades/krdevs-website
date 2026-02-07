@@ -4,57 +4,198 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>KR Devs - Soluções em Software</title>
+    <title>Christian de Andrade | Software Engineer</title>
     <style>
+        /* Reset e Fontes */
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-primary: #f8fafc;
+            --text-secondary: #94a3b8;
+            --accent-color: #38bdf8;
+            /* Azul Tech */
+            --java-color: #f89820;
+            --python-color: #306998;
+        }
+
         body {
-            font-family: 'Courier New', Courier, monospace;
-            background-color: #1a1a1a;
-            color: #00ff00;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            margin: 0;
             display: flex;
             justify-content: center;
             align-items: center;
-            height: 100vh;
-            margin: 0;
+            min-height: 100vh;
+            padding: 20px;
         }
 
-        .container {
+        /* Container Principal (Cartão) */
+        .profile-card {
+            background-color: var(--card-bg);
+            padding: 40px;
+            border-radius: 24px;
             text-align: center;
+            max-width: 400px;
+            width: 100%;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: transform 0.3s ease;
         }
 
+        .profile-card:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Foto de Perfil */
+        .avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid var(--accent-color);
+            margin-bottom: 20px;
+            background-color: #334155;
+        }
+
+        /* Tipografia */
         h1 {
-            font-size: 2.5rem;
+            font-size: 1.5rem;
+            margin: 0 0 8px 0;
+            font-weight: 700;
         }
 
-        p {
-            font-size: 1.2rem;
+        .role {
+            color: var(--accent-color);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            font-weight: 600;
+            margin-bottom: 16px;
+        }
+
+        .bio {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin-bottom: 24px;
+        }
+
+        /* Tech Stack (Tags) */
+        .tech-stack {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+        }
+
+        .tag {
+            background-color: rgba(255, 255, 255, 0.05);
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .tag.java {
+            color: var(--java-color);
+            border-color: rgba(248, 152, 32, 0.2);
+        }
+
+        .tag.python {
+            color: var(--python-color);
+            border-color: rgba(48, 105, 152, 0.2);
+        }
+
+        /* Botões de Link */
+        .links {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background-color: transparent;
+            color: var(--text-primary);
+            text-decoration: none;
+            padding: 12px;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.2s;
+            font-weight: 500;
+        }
+
+        .btn:hover {
+            background-color: rgba(56, 189, 248, 0.1);
+            border-color: var(--accent-color);
+            color: var(--accent-color);
+        }
+
+        .btn.primary {
+            background-color: var(--accent-color);
+            color: #0f172a;
+            border: none;
+            font-weight: 700;
+        }
+
+        .btn.primary:hover {
+            background-color: #0ea5e9;
             color: #ffffff;
         }
 
-        a {
-            color: #00ff00;
-            text-decoration: none;
-            border: 1px solid #00ff00;
-            padding: 10px 20px;
-            margin-top: 20px;
-            display: inline-block;
-            transition: 0.3s;
-        }
-
-        a:hover {
-            background-color: #00ff00;
-            color: #1a1a1a;
+        /* Rodapé */
+        .footer {
+            margin-top: 30px;
+            font-size: 0.75rem;
+            color: #475569;
         }
     </style>
 </head>
 
 <body>
-    <div class="container">
-        <h1>&lt;KR Devs /&gt;</h1>
-        <p>Desenvolvimento de Software Java & Python</p>
-        <p>Christian de Andrade</p>
-        <br>
-        <a href="mailto:christian@krdevs.com">Entre em Contato</a>
+
+    <div class="profile-card">
+        <img src="https://ui-avatars.com/api/?name=Christian+Andrade&background=0D8ABC&color=fff&size=256"
+            alt="Foto de Christian" class="avatar">
+
+        <h1>Christian de Andrade</h1>
+        <div class="role">Software Engineer</div>
+
+        <p class="bio">
+            Transformando café em código Java & Python.<br>
+            Foco em soluções Backend robustas e escaláveis.
+        </p>
+
+        <div class="tech-stack">
+            <span class="tag java">☕ Java</span>
+            <span class="tag python">🐍 Python</span>
+            <span class="tag">Spring Boot</span>
+            <span class="tag">Docker</span>
+        </div>
+
+        <div class="links">
+            <a href="mailto:christian@krdevs.com" class="btn primary">
+                Entrar em Contato
+            </a>
+            <a href="https://github.com" target="_blank" class="btn">
+                GitHub
+            </a>
+            <a href="https://linkedin.com" target="_blank" class="btn">
+                LinkedIn
+            </a>
+        </div>
+
+        <div class="footer">
+            &copy; 2026 KR Devs. All rights reserved.
+        </div>
     </div>
+
 </body>
 
 </html>
