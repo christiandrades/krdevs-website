@@ -1,261 +1,432 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-
+<!doctype html>
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Christian de Andrade | Software Engineer</title>
-
-    <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
-
-    <style>
-        /* Reset e Fontes */
-        :root {
-            --bg-color: #0f172a;
-            --card-bg: #1e293b;
-            --text-primary: #f8fafc;
-            --text-secondary: #94a3b8;
-            --accent-color: #38bdf8;
-            /* Azul Tech */
-
-            /* Cores Oficiais das Tecnologias */
-            --java-color: #f89820;
-            --python-color: #3776ab;
-            --spring-color: #6db33f;
-            --docker-color: #2496ed;
-        }
-
-        body {
-            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-            background-color: var(--bg-color);
-            color: var(--text-primary);
-            margin: 0;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            min-height: 100vh;
-            padding: 20px;
-        }
-
-        /* Container Principal (Cartão) */
-        .profile-card {
-            background-color: var(--card-bg);
-            padding: 40px;
-            border-radius: 24px;
-            text-align: center;
-            max-width: 400px;
-            width: 100%;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
-            border: 1px solid rgba(255, 255, 255, 0.05);
-            transition: transform 0.3s ease;
-        }
-
-        .profile-card:hover {
-            transform: translateY(-5px);
-        }
-
-        /* Foto de Perfil */
-        .avatar {
-            width: 120px;
-            height: 120px;
-            border-radius: 50%;
-            object-fit: cover;
-            border: 3px solid var(--accent-color);
-            margin-bottom: 20px;
-            background-color: #334155;
-        }
-
-        /* Tipografia */
-        h1 {
-            font-size: 1.5rem;
-            margin: 0 0 8px 0;
-            font-weight: 700;
-        }
-
-        .role {
-            color: var(--accent-color);
-            font-size: 0.9rem;
-            text-transform: uppercase;
-            letter-spacing: 1.5px;
-            font-weight: 600;
-            margin-bottom: 16px;
-        }
-
-        .bio {
-            color: var(--text-secondary);
-            font-size: 0.95rem;
-            line-height: 1.6;
-            margin-bottom: 24px;
-        }
-
-        /* Tech Stack (Tags) */
-        .tech-stack {
-            display: flex;
-            justify-content: center;
-            gap: 10px;
-            margin-bottom: 30px;
-            flex-wrap: wrap;
-        }
-
-        .tag {
-            background-color: rgba(255, 255, 255, 0.05);
-            padding: 8px 14px;
-            /* Aumentei um pouco para caber os ícones */
-            border-radius: 20px;
-            font-size: 0.85rem;
-            color: var(--text-secondary);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            /* Espaço entre ícone e texto */
-            transition: all 0.2s;
-        }
-
-        /* Efeito Hover nas Tags */
-        .tag:hover {
-            background-color: rgba(255, 255, 255, 0.1);
-            color: #fff;
-        }
-
-        /* Cores Específicas das Tags */
-        .tag.java i {
-            color: var(--java-color);
-            font-size: 1.1em;
-        }
-
-        .tag.java {
-            border-color: rgba(248, 152, 32, 0.2);
-        }
-
-        .tag.python i {
-            color: var(--python-color);
-            font-size: 1.1em;
-        }
-
-        .tag.python {
-            border-color: rgba(55, 118, 171, 0.2);
-        }
-
-        .tag.spring i {
-            color: var(--spring-color);
-            font-size: 1.1em;
-        }
-
-        .tag.spring {
-            border-color: rgba(109, 179, 63, 0.2);
-        }
-
-        .tag.docker i {
-            color: var(--docker-color);
-            font-size: 1.2em;
-        }
-
-        .tag.docker {
-            border-color: rgba(36, 150, 237, 0.2);
-        }
-
-
-        /* Botões de Link */
-        .links {
-            display: flex;
-            flex-direction: column;
-            gap: 12px;
-        }
-
-        .btn {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 10px;
-            background-color: transparent;
-            color: var(--text-primary);
-            text-decoration: none;
-            padding: 12px;
-            border-radius: 12px;
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            transition: all 0.2s;
-            font-weight: 500;
-        }
-
-        .btn i {
-            font-size: 1.2rem;
-            /* Tamanho dos ícones nos botões */
-        }
-
-        .btn:hover {
-            background-color: rgba(56, 189, 248, 0.1);
-            border-color: var(--accent-color);
-            color: var(--accent-color);
-        }
-
-        .btn.primary {
-            background-color: var(--accent-color);
-            color: #0f172a;
-            border: none;
-            font-weight: 700;
-        }
-
-        .btn.primary:hover {
-            background-color: #0ea5e9;
-            color: #ffffff;
-        }
-
-        /* Rodapé */
-        .footer {
-            margin-top: 30px;
-            font-size: 0.75rem;
-            color: #475569;
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Christian de Andrade — Backend Java Developer building Spring Boot REST APIs with PostgreSQL.">
+<link rel="icon" href="data:,">
+<title>Christian de Andrade — Backend Java Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#eef2f5; --panel:#f8fafb; --panel2:#e3ebf0; --ink:#10202e; --muted:#536978;
+  --line:#c7d3db; --accent:#c75109; --accent-ink:#fff7f0; --teal:#0d6e6e; --navy:#122f45;
+  --code:#0e2233; --code-ink:#dcebf5; --shadow:0 24px 60px rgba(16,42,61,.14);
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#08131c;--panel:#0e1e2b;--panel2:#132838;--ink:#e8f1f6;--muted:#a7bcc9;--line:#294457;--accent:#f0782e;--accent-ink:#1c0e04;--teal:#43c6bd;--navy:#dcebf5;--code:#050e16;--code-ink:#dcebf5;--shadow:0 24px 60px rgba(0,0,0,.35)}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans",system-ui,sans-serif;line-height:1.55;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+a{color:inherit}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{min-height:68px;display:flex;align-items:center;gap:28px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:700;letter-spacing:-.02em;margin-right:auto;min-height:44px}
+.mark{width:38px;height:38px;display:grid;place-items:center;background:var(--navy);color:var(--bg);font-family:"IBM Plex Mono",monospace;font-size:15px;font-weight:600;border-radius:4px}
+@media(prefers-color-scheme:dark){.mark{color:#08131c}}
+.brand small{display:block;color:var(--muted);font-weight:500;font-size:12px;letter-spacing:.02em}
+.links{display:flex;gap:4px}
+.links a{text-decoration:none;color:var(--muted);font-size:14px;font-weight:600;padding:10px 11px;border-radius:4px}
+.links a:hover{color:var(--ink);background:var(--panel2)}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:var(--panel)}
+.lang button{border:0;background:transparent;color:var(--muted);font:600 13px "IBM Plex Mono",monospace;min-width:44px;min-height:36px;border-radius:999px;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.hero{padding:76px 0 64px;border-bottom:1px solid var(--line);background:
+  linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+  background-size:72px 72px;background-position:center top}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(340px,.88fr);gap:56px;align-items:center}
+.eyebrow{font:600 13px "IBM Plex Mono",monospace;color:var(--accent);text-transform:uppercase;letter-spacing:.14em;margin:0 0 18px}
+h1{font-size:clamp(48px,7vw,88px);line-height:.96;letter-spacing:-.055em;margin:0;max-width:780px}
+h1 span{color:var(--teal)}
+.lede{font-size:clamp(18px,2.2vw,23px);color:var(--muted);max-width:690px;margin:28px 0 0}
+.lede strong{color:var(--ink)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:12px 20px;border-radius:4px;text-decoration:none;font-weight:700;border:1px solid var(--ink)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn.secondary{background:var(--panel)}
+.btn:hover{transform:translateY(-1px)}
+.meta{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:28px;color:var(--muted);font-size:14px}
+.meta span{display:inline-flex;gap:8px;align-items:center}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--teal)}
+.blueprint{background:var(--code);color:var(--code-ink);border-radius:8px;box-shadow:var(--shadow);overflow:hidden;border:1px solid rgba(255,255,255,.08)}
+.bp-head{display:flex;justify-content:space-between;gap:16px;padding:16px 20px;border-bottom:1px solid rgba(220,235,245,.16);font:500 12px "IBM Plex Mono",monospace;color:#9fc0d4}
+.bp-body{padding:24px}
+.flow{display:grid;gap:0}
+.node{border:1px solid rgba(220,235,245,.28);border-radius:6px;padding:14px 16px;background:rgba(255,255,255,.035)}
+.node b{display:block;font-size:16px}
+.node span{color:#9fc0d4;font-size:13px}
+.arrow{height:30px;display:grid;place-items:center;color:#f0782e;font-family:"IBM Plex Mono",monospace}
+.side{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}
+.side div{border-top:2px solid #f0782e;padding-top:10px;font:500 12px "IBM Plex Mono",monospace;color:#c8dde9}
+.bp-foot{padding:16px 20px;border-top:1px solid rgba(220,235,245,.16);color:#9fc0d4;font:400 13px "IBM Plex Mono",monospace}
+.proof{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line)}
+.proof div{padding:24px 26px;border-right:1px solid var(--line)}
+.proof div:last-child{border-right:0}
+.proof small{display:block;color:var(--muted);font:600 11px "IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.12em;margin-bottom:6px}
+.proof strong{font-size:17px;line-height:1.3}
+section{padding:84px 0;border-bottom:1px solid var(--line)}
+.sec-head{display:grid;grid-template-columns:90px 1fr;gap:28px;margin-bottom:44px;align-items:start}
+.num{font:600 14px "IBM Plex Mono",monospace;color:var(--accent);padding-top:10px}
+h2{font-size:clamp(34px,4.5vw,54px);line-height:1.05;letter-spacing:-.04em;margin:0}
+.sec-head p{color:var(--muted);font-size:18px;max-width:720px;margin:14px 0 0}
+.feature{display:grid;grid-template-columns:1.05fr .95fr;border:1px solid var(--line);background:var(--panel);border-radius:8px;overflow:hidden}
+.feature-copy{padding:38px}
+.tag{display:inline-block;font:600 11px "IBM Plex Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);border:1px solid currentColor;border-radius:999px;padding:5px 10px;margin-bottom:20px}
+h3{font-size:30px;line-height:1.15;letter-spacing:-.03em;margin:0 0 14px}
+.feature p,.project p{color:var(--muted);margin:0}
+.feature ul{margin:24px 0 0;padding:0;list-style:none;display:grid;gap:12px}
+.feature li{padding-left:24px;position:relative}
+.feature li:before{content:"";position:absolute;left:0;top:.62em;width:10px;height:2px;background:var(--accent)}
+.stack{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.stack span{font:500 12px "IBM Plex Mono",monospace;background:var(--panel2);border:1px solid var(--line);padding:6px 9px;border-radius:4px}
+.feature-visual{background:var(--navy);color:#e8f1f6;padding:38px;display:flex;flex-direction:column;justify-content:space-between;gap:36px}
+@media(prefers-color-scheme:dark){.feature-visual{background:#0a2a3d}}
+.layers{display:grid;gap:10px;font-family:"IBM Plex Mono",monospace;font-size:13px}
+.layer{display:flex;justify-content:space-between;gap:18px;border:1px solid rgba(232,241,246,.25);padding:13px 15px;border-radius:5px}
+.layer span{color:#a9c6d8}
+.feature-visual p{color:#bdd2df;font-size:15px}
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
+.project{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:28px;display:flex;flex-direction:column}
+.project h3{font-size:23px}
+.project .role{font:600 11px "IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.12em;color:var(--accent);margin-bottom:16px}
+.project a{margin-top:auto;padding-top:24px;font-weight:700;text-decoration:none;display:inline-flex;min-height:44px;align-items:center}
+.timeline{display:grid}
+.job{display:grid;grid-template-columns:220px 1fr;gap:36px;padding:30px 0;border-top:1px solid var(--line)}
+.job:last-child{border-bottom:1px solid var(--line)}
+.when{font:600 13px "IBM Plex Mono",monospace;color:var(--muted);padding-top:5px}
+.job h3{font-size:24px;margin-bottom:4px}
+.org{color:var(--teal);font-weight:700;margin-bottom:10px}
+.job p{color:var(--muted);max-width:780px;margin:0}
+.skills{display:grid;border-top:1px solid var(--line)}
+.skill{display:grid;grid-template-columns:260px 1fr;gap:36px;padding:24px 0;border-bottom:1px solid var(--line);align-items:start}
+.skill h3{font-size:19px;margin:0}
+.skill p{margin:0;color:var(--muted)}
+.skill .stack{margin-top:0}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.about-copy{font-size:19px;color:var(--muted)}
+.about-copy strong{color:var(--ink)}
+.edu{display:grid;gap:0;border-top:1px solid var(--line)}
+.edu div{padding:18px 0;border-bottom:1px solid var(--line)}
+.edu b{display:block}
+.edu span{color:var(--muted);font-size:14px}
+.contact{background:var(--navy);color:#eef6fa;border-bottom:0}
+@media(prefers-color-scheme:dark){.contact{background:#0a2a3d}}
+.contact .num{color:#f5a26b}
+.contact .sec-head p{color:#bdd2df}
+.email{font-size:clamp(28px,5vw,58px);font-weight:700;letter-spacing:-.04em;text-decoration:none;overflow-wrap:anywhere;line-height:1.1}
+.email:hover{color:#f5a26b}
+.contact-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.contact .btn{border-color:rgba(238,246,250,.55);color:#eef6fa;background:transparent}
+.contact .btn.primary{background:var(--accent);border-color:var(--accent);color:#fff7f0}
+footer{padding:28px 0 calc(28px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));background:var(--navy);color:#a9c6d8;font-size:14px}
+@media(prefers-color-scheme:dark){footer{background:#0a2a3d}}
+.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:1px solid rgba(238,246,250,.18);padding-top:24px}
+@media(max-width:900px){
+  .links{display:none}.hero-grid,.feature,.about-grid{grid-template-columns:1fr}
+  .proof{grid-template-columns:1fr 1fr}.proof div{border-bottom:1px solid var(--line)}
+  .projects{grid-template-columns:1fr}.hero{padding-top:52px}
+}
+@media(max-width:620px){
+  .wrap{width:calc(100% - 32px)} .brand small{display:none}
+  h1{font-size:47px}.sec-head{grid-template-columns:1fr;gap:8px}.num{padding:0}
+  section{padding:60px 0}.feature-copy,.feature-visual{padding:26px}
+  .job,.skill{grid-template-columns:1fr;gap:10px}.proof{grid-template-columns:1fr}
+  .proof div{border-right:0;padding:18px 0}.side{grid-template-columns:1fr}
+  .actions .btn{width:100%;justify-content:center}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover{transform:none}}
+</style>
 </head>
-
 <body>
-
-    <div class="profile-card">
-        <img src="https://ui-avatars.com/api/?name=Christian+Andrade&background=0D8ABC&color=fff&size=256"
-            alt="Foto de Christian" class="avatar">
-
-        <h1>Christian de Andrade</h1>
-        <div class="role">Software Engineer</div>
-
-        <p class="bio">
-            Transformando café em código Java & Python.<br>
-            Foco em soluções Backend robustas e escaláveis.
-        </p>
-
-        <div class="tech-stack">
-            <span class="tag java">
-                <i class="devicon-java-plain"></i> Java
-            </span>
-            <span class="tag python">
-                <i class="devicon-python-plain"></i> Python
-            </span>
-            <span class="tag spring">
-                <i class="devicon-spring-original"></i> Spring Boot
-            </span>
-            <span class="tag docker">
-                <i class="devicon-docker-plain"></i> Docker
-            </span>
-        </div>
-
-        <div class="links">
-            <a href="mailto:christian@krdevs.com" class="btn primary">
-                <i class="devicon-google-plain"></i> Entrar em Contato
-            </a>
-            <a href="https://github.com/christiandrades" target="_blank" class="btn">
-                <i class="devicon-github-original"></i> GitHub
-            </a>
-            <a href="https://www.linkedin.com/in/christiandrades" target="_blank" class="btn">
-                <i class="devicon-linkedin-plain"></i> LinkedIn
-            </a>
-        </div>
-
-        <div class="footer">
-            &copy; 2026 KR Devs. All rights reserved.
-        </div>
+<header class="topbar">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Christian de Andrade — home">
+      <span class="mark">KR</span>
+      <span>Christian de Andrade<small>krdevs.com</small></span>
+    </a>
+    <nav class="links" aria-label="Primary">
+      <a href="#projects" data-i18n="navProjects">Projects</a>
+      <a href="#experience" data-i18n="navExperience">Experience</a>
+      <a href="#skills" data-i18n="navSkills">Skills</a>
+      <a href="#about" data-i18n="navAbout">About</a>
+      <a href="#contact" data-i18n="navContact">Contact</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" id="lang-en" aria-pressed="true">EN</button>
+      <button type="button" id="lang-pt" aria-pressed="false">PT</button>
     </div>
+  </div>
+</header>
 
+<main id="top">
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow" data-i18n="eyebrow">Backend Java Developer</p>
+        <h1><span data-i18n="h1a">Reliable APIs</span> <span data-i18n="h1b">for real-world systems.</span></h1>
+        <p class="lede"><strong>Christian de Andrade</strong> <span data-i18n="lede">builds backend services with Spring Boot, REST APIs and PostgreSQL — currently at NEES/UFAL on a public cultural-heritage platform for IPHAN.</span></p>
+        <div class="actions">
+          <a class="btn primary" href="#projects"><span data-i18n="viewProjects">View projects</span><span aria-hidden="true">→</span></a>
+          <a class="btn secondary" href="mailto:christian@krdevs.com"><span data-i18n="getInTouch">Get in touch</span></a>
+        </div>
+        <div class="meta">
+          <span><i class="dot"></i><span data-i18n="based">Based in Arapiraca, Brazil</span></span>
+          <span data-i18n="remote">Interested in remote backend roles</span>
+          <span data-i18n="englishMeta">English: intermediate, improving toward professional fluency</span>
+        </div>
+      </div>
+      <aside class="blueprint" aria-label="Backend architecture overview">
+        <div class="bp-head"><span>request-flow</span><span>Java 21 · Spring Boot 3.5.x</span></div>
+        <div class="bp-body">
+          <div class="flow">
+            <div class="node"><b data-i18n="nodeClient">Client application</b><span data-i18n="nodeClientSub">Authenticated requests over HTTPS</span></div>
+            <div class="arrow" aria-hidden="true">↓</div>
+            <div class="node"><b>REST API</b><span data-i18n="nodeApiSub">Controllers · DTOs · validation · error handling</span></div>
+            <div class="arrow" aria-hidden="true">↓</div>
+            <div class="node"><b data-i18n="nodeService">Service layer</b><span data-i18n="nodeServiceSub">Business rules · filters · document masking</span></div>
+            <div class="arrow" aria-hidden="true">↓</div>
+            <div class="node"><b>PostgreSQL</b><span data-i18n="nodeDbSub">Relational data · migrations · repositories</span></div>
+          </div>
+          <div class="side">
+            <div>Keycloak<br><span data-i18n="sideAuth">identity &amp; access</span></div>
+            <div>MinIO<br><span data-i18n="sideFiles">file storage</span></div>
+            <div>Liquibase<br><span data-i18n="sideMigrations">schema migrations</span></div>
+          </div>
+        </div>
+        <div class="bp-foot" data-i18n="bpFoot">Layered architecture, built for maintainability.</div>
+      </aside>
+    </div>
+  </div>
+
+  <div class="wrap proof" aria-label="Profile summary">
+    <div><small data-i18n="proof1k">Current role</small><strong data-i18n="proof1v">Backend Java Developer at NEES/UFAL</strong></div>
+    <div><small data-i18n="proof2k">Core stack</small><strong>Java · Spring Boot · PostgreSQL</strong></div>
+    <div><small data-i18n="proof3k">Domain edge</small><strong data-i18n="proof3v">Public sector + health operations</strong></div>
+    <div><small data-i18n="proof4k">Working style</small><strong data-i18n="proof4v">Layered design, tests, clear APIs</strong></div>
+  </div>
+
+  <section id="projects">
+    <div class="wrap">
+      <div class="sec-head"><div class="num">01</div><div>
+        <h2 data-i18n="projectsTitle">Selected work</h2>
+        <p data-i18n="projectsIntro">Professional backend work first, then the products and learning projects that sharpen the same craft.</p>
+      </div></div>
+
+      <article class="feature">
+        <div class="feature-copy">
+          <span class="tag" data-i18n="cnartTag">Professional work · NEES/UFAL</span>
+          <h3>CNART — IPHAN cultural-heritage platform</h3>
+          <p data-i18n="cnartText">Backend development for a public system that manages cultural-heritage records, auctions, files and public receipts. My work focuses on API endpoints and the business rules behind them, with privacy-conscious handling of personal documents.</p>
+          <ul>
+            <li data-i18n="cnart1">REST endpoints for records, auctions, uploads and public receipts</li>
+            <li data-i18n="cnart2">Search and filtering, including lookup by public locator code</li>
+            <li data-i18n="cnart3">Document masking aligned with Brazil's LGPD privacy law</li>
+            <li data-i18n="cnart4">Layered architecture: controllers, services, repositories, DTOs and mappers</li>
+          </ul>
+          <div class="stack"><span>Java 21</span><span>Spring Boot 3.5.x</span><span>PostgreSQL</span><span>Liquibase</span><span>Keycloak</span><span>MinIO</span></div>
+        </div>
+        <div class="feature-visual">
+          <div class="layers" aria-hidden="true">
+            <div class="layer"><b>Controller</b><span>HTTP · DTO</span></div>
+            <div class="layer"><b>Service</b><span data-i18n="layerService">business rules</span></div>
+            <div class="layer"><b>Repository</b><span>Spring Data</span></div>
+            <div class="layer"><b>PostgreSQL</b><span>Liquibase</span></div>
+          </div>
+          <p data-i18n="cnartNote">A public-sector system where correctness, traceability and privacy matter as much as speed of delivery.</p>
+        </div>
+      </article>
+
+      <div class="projects">
+        <article class="project">
+          <div class="role" data-i18n="avRole">MVP in development</div>
+          <h3>Academia Viva</h3>
+          <p data-i18n="avText">Management system for community health gyms: professionals, participants, class groups and attendance — designed from the daily reality of running one.</p>
+          <div class="stack"><span data-i18n="avS1">Health domain</span><span data-i18n="avS2">Scheduling</span><span data-i18n="avS3">Attendance</span></div>
+        </article>
+        <article class="project">
+          <div class="role" data-i18n="gsRole">Product project</div>
+          <h3>GestãoSaúde</h3>
+          <p data-i18n="gsText">Health-management software exploring how small public-health teams can organize people, activities and records without spreadsheet chaos.</p>
+          <div class="stack"><span data-i18n="gsS1">Health domain</span><span data-i18n="gsS2">Records</span><span data-i18n="gsS3">Workflows</span></div>
+        </article>
+        <article class="project">
+          <div class="role" data-i18n="dbaRole">Learning in public</div>
+          <h3>DBA Junior Roadmap 2.0</h3>
+          <p data-i18n="dbaText">A structured, version-controlled study roadmap for database fundamentals — practiced with real team workflows on GitHub, not just theory.</p>
+          <div class="stack"><span>SQL</span><span>PostgreSQL</span><span>Git</span></div>
+          <a href="https://github.com/christiandrades" target="_blank" rel="noopener"><span data-i18n="seeGithub">See it on GitHub</span>&nbsp;→</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <div class="sec-head"><div class="num">02</div><div>
+        <h2 data-i18n="expTitle">Experience</h2>
+        <p data-i18n="expIntro">A career change with an advantage: two decades running health programs taught me how real operations, records and people actually work.</p>
+      </div></div>
+      <div class="timeline">
+        <article class="job">
+          <div class="when" data-i18n="job1When">Current</div>
+          <div><h3 data-i18n="job1Title">Backend Java Developer</h3><div class="org">NEES / UFAL — IPHAN · CNART</div>
+          <p data-i18n="job1Text">Building and maintaining the cnart-api backend: REST endpoints, filters, file uploads, public receipts and LGPD-conscious document masking, in a layered Spring Boot architecture.</p></div>
+        </article>
+        <article class="job">
+          <div class="when" data-i18n="job2When">Current</div>
+          <div><h3 data-i18n="job2Title">Coordinator, Academia da Saúde</h3><div class="org" data-i18n="job2Org">Municipality of Arapiraca, Alagoas</div>
+          <p data-i18n="job2Text">Coordinating a public community-health gym: class groups, participant records and official health-system reporting. This is the domain knowledge behind Academia Viva and GestãoSaúde.</p></div>
+        </article>
+        <article class="job">
+          <div class="when">20+ <span data-i18n="years">years</span></div>
+          <div><h3 data-i18n="job3Title">Physical Education Professional &amp; Personal Trainer</h3><div class="org" data-i18n="job3Org">Licensed — UFAL</div>
+          <p data-i18n="job3Text">Licensed in physical education with more than 20 years of practice, including in-person personal training managed through digital tools.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <div class="sec-head"><div class="num">03</div><div>
+        <h2 data-i18n="skillsTitle">Skills</h2>
+        <p data-i18n="skillsIntro">Java backend is the center. Everything else supports it.</p>
+      </div></div>
+      <div class="skills">
+        <div class="skill"><h3 data-i18n="sk1">Backend</h3><div class="stack"><span>Java 21</span><span>Spring Boot</span><span>REST APIs</span><span>DTOs &amp; mappers</span><span data-i18n="skValidation">Validation &amp; error handling</span></div></div>
+        <div class="skill"><h3 data-i18n="sk2">Data</h3><div class="stack"><span>PostgreSQL</span><span>SQL</span><span>Liquibase</span><span>Spring Data JPA</span></div></div>
+        <div class="skill"><h3 data-i18n="sk3">Platform</h3><div class="stack"><span>Keycloak</span><span>MinIO</span><span>Docker</span><span>Git / GitHub / GitLab</span></div></div>
+        <div class="skill"><h3 data-i18n="sk4">Quality</h3><div class="stack"><span data-i18n="skTests">Automated tests</span><span>Arrange–Act–Assert</span><span data-i18n="skReview">Code review</span><span data-i18n="skLayered">Layered architecture</span></div></div>
+        <div class="skill"><h3 data-i18n="sk5">Also</h3><p data-i18n="skAlso">Python as a secondary language; health-domain expertise from 20+ years in physical education and public-health operations.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head"><div class="num">04</div><div>
+        <h2 data-i18n="aboutTitle">About</h2>
+      </div></div>
+      <div class="about-grid">
+        <div class="about-copy">
+          <p><strong data-i18n="aboutStrong">I came to software from public health — and I build like it.</strong> <span data-i18n="about1">Records have to be right, privacy is not optional, and the person on the other side of the system is real. That mindset now goes into every API I design.</span></p>
+          <p data-i18n="about2">My goal is to grow as a backend engineer in strong teams, working remotely and, long term, with opportunities in Europe. I am actively improving my spoken English toward professional fluency.</p>
+        </div>
+        <div class="edu">
+          <div><b data-i18n="edu1">Software Engineering — Estácio</b><span data-i18n="edu1s">Bachelor's degree in progress</span></div>
+          <div><b data-i18n="edu2">Back-End Java &amp; Full Stack Python — EBAC</b><span data-i18n="edu2s">Professional programs in progress</span></div>
+          <div><b data-i18n="edu3">Specialization in Public Policy Management &amp; Digital Transformation</b><span>FEAC / NEES / UFAL — <span data-i18n="inProgress">in progress</span></span></div>
+          <div><b data-i18n="edu4">Physical Education — UFAL</b><span data-i18n="edu4s">Licentiate and bachelor's degrees</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <div class="sec-head"><div class="num">05</div><div>
+        <h2 data-i18n="contactTitle">Let's talk backend.</h2>
+        <p data-i18n="contactIntro">For backend Java roles, freelance APIs or a copy of my CV, email is the fastest route.</p>
+      </div></div>
+      <a class="email" href="mailto:christian@krdevs.com">christian@krdevs.com</a>
+      <div class="contact-actions">
+        <a class="btn primary" href="mailto:christian@krdevs.com?subject=CV%20request%20—%20Christian%20de%20Andrade"><span data-i18n="requestCv">Request my CV</span></a>
+        <a class="btn" href="https://github.com/christiandrades" target="_blank" rel="noopener">GitHub ↗</a>
+        <a class="btn" href="https://linkedin.com/in/christiandrades" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="year">2026</span> Christian de Andrade · krdevs.com</span>
+    <span data-i18n="footNote">Arapiraca, Alagoas, Brazil · Backend Java · Spring Boot · PostgreSQL</span>
+  </div>
+</footer>
+
+<script>
+var dict = {
+en:{},
+pt:{
+  navProjects:"Projetos",navExperience:"Experiência",navSkills:"Skills",navAbout:"Sobre",navContact:"Contato",
+  eyebrow:"Desenvolvedor Backend Java",h1a:"APIs confiáveis",h1b:"para sistemas reais.",
+  lede:"desenvolve serviços backend com Spring Boot, APIs REST e PostgreSQL — atualmente no NEES/UFAL, em uma plataforma pública de patrimônio cultural para o IPHAN.",
+  viewProjects:"Ver projetos",getInTouch:"Falar comigo",based:"Baseado em Arapiraca, Brasil",
+  remote:"Interesse em vagas backend remotas",englishMeta:"Inglês: intermediário, evoluindo para fluência profissional",
+  nodeClient:"Aplicação cliente",nodeClientSub:"Requisições autenticadas via HTTPS",
+  nodeApiSub:"Controllers · DTOs · validação · tratamento de erros",
+  nodeService:"Camada de serviço",nodeServiceSub:"Regras de negócio · filtros · mascaramento de documentos",
+  nodeDbSub:"Dados relacionais · migrações · repositórios",
+  sideAuth:"identidade e acesso",sideFiles:"armazenamento de arquivos",sideMigrations:"migrações de schema",
+  bpFoot:"Arquitetura em camadas, feita para manutenção.",
+  proof1k:"Cargo atual",proof1v:"Desenvolvedor Backend Java no NEES/UFAL",proof2k:"Stack principal",
+  proof3k:"Diferencial de domínio",proof3v:"Setor público + operação em saúde",
+  proof4k:"Jeito de trabalhar",proof4v:"Design em camadas, testes, APIs claras",
+  projectsTitle:"Trabalhos selecionados",
+  projectsIntro:"Primeiro o trabalho profissional em backend; depois os produtos e projetos de estudo que afiam o mesmo ofício.",
+  cnartTag:"Trabalho profissional · NEES/UFAL",
+  cnartText:"Desenvolvimento backend de um sistema público que gerencia registros de patrimônio cultural, leilões, arquivos e recibos públicos. Meu trabalho se concentra nos endpoints da API e nas regras de negócio por trás deles, com tratamento de documentos pessoais atento à privacidade.",
+  cnart1:"Endpoints REST para registros, leilões, uploads e recibos públicos",
+  cnart2:"Busca e filtros, incluindo consulta por código localizador público",
+  cnart3:"Mascaramento de documentos alinhado à LGPD",
+  cnart4:"Arquitetura em camadas: controllers, services, repositories, DTOs e mappers",
+  layerService:"regras de negócio",
+  cnartNote:"Um sistema do setor público em que correção, rastreabilidade e privacidade importam tanto quanto velocidade de entrega.",
+  avRole:"MVP em desenvolvimento",
+  avText:"Sistema de gestão para academias da saúde comunitárias: profissionais, participantes, turmas e frequência — desenhado a partir da realidade diária de coordenar uma.",
+  avS1:"Domínio saúde",avS2:"Agendamento",avS3:"Frequência",
+  gsRole:"Projeto de produto",
+  gsText:"Software de gestão em saúde explorando como pequenas equipes de saúde pública podem organizar pessoas, atividades e registros sem o caos das planilhas.",
+  gsS1:"Domínio saúde",gsS2:"Registros",gsS3:"Fluxos de trabalho",
+  dbaRole:"Aprendendo em público",
+  dbaText:"Roadmap de estudos estruturado e versionado de fundamentos de banco de dados — praticado com fluxos reais de time no GitHub, não só teoria.",
+  seeGithub:"Ver no GitHub",
+  expTitle:"Experiência",
+  expIntro:"Uma transição de carreira com vantagem: duas décadas operando programas de saúde me ensinaram como operações, registros e pessoas realmente funcionam.",
+  job1When:"Atual",job1Title:"Desenvolvedor Backend Java",
+  job1Text:"Construção e manutenção do backend cnart-api: endpoints REST, filtros, uploads de arquivos, recibos públicos e mascaramento de documentos atento à LGPD, em arquitetura Spring Boot em camadas.",
+  job2When:"Atual",job2Title:"Coordenador, Academia da Saúde",job2Org:"Prefeitura de Arapiraca, Alagoas",
+  job2Text:"Coordenação de uma academia da saúde pública: turmas, registros de participantes e relatórios oficiais do sistema de saúde. É esse conhecimento de domínio que está por trás do Academia Viva e do GestãoSaúde.",
+  years:"anos",job3Title:"Profissional de Educação Física e Personal Trainer",job3Org:"Formado — UFAL",
+  job3Text:"Formado em educação física com mais de 20 anos de prática, incluindo personal training presencial gerenciado com ferramentas digitais.",
+  skillsTitle:"Skills",skillsIntro:"Backend Java é o centro. Todo o resto dá suporte.",
+  sk1:"Backend",skValidation:"Validação e tratamento de erros",sk2:"Dados",sk3:"Plataforma",sk4:"Qualidade",
+  skTests:"Testes automatizados",skReview:"Revisão de código",skLayered:"Arquitetura em camadas",sk5:"Também",
+  skAlso:"Python como linguagem secundária; expertise no domínio saúde vinda de 20+ anos em educação física e operação em saúde pública.",
+  aboutTitle:"Sobre",
+  aboutStrong:"Vim da saúde pública para o software — e construo assim.",
+  about1:"Registros precisam estar certos, privacidade não é opcional e a pessoa do outro lado do sistema é real. Essa mentalidade hoje entra em cada API que desenho.",
+  about2:"Meu objetivo é crescer como engenheiro backend em times fortes, trabalhando remotamente e, no longo prazo, com oportunidades na Europa. Estou melhorando ativamente meu inglês falado rumo à fluência profissional.",
+  edu1:"Engenharia de Software — Estácio",edu1s:"Graduação em andamento",
+  edu2:"Back-End Java e Full Stack Python — EBAC",edu2s:"Formações profissionais em andamento",
+  edu3:"Especialização em Gestão de Políticas Públicas e Transformação Digital",inProgress:"em andamento",
+  edu4:"Educação Física — UFAL",edu4s:"Licenciatura e bacharelado",
+  contactTitle:"Vamos falar de backend.",
+  contactIntro:"Para vagas backend Java, APIs freelance ou uma cópia do meu currículo, o e-mail é o caminho mais rápido.",
+  requestCv:"Pedir meu currículo",
+  footNote:"Arapiraca, Alagoas, Brasil · Backend Java · Spring Boot · PostgreSQL"
+}};
+var originals = {};
+document.querySelectorAll("[data-i18n]").forEach(function(el){ originals[el.getAttribute("data-i18n")] = el.textContent; });
+function setLang(lang){
+  document.documentElement.lang = lang === "pt" ? "pt-BR" : "en";
+  document.querySelectorAll("[data-i18n]").forEach(function(el){
+    var key = el.getAttribute("data-i18n");
+    el.textContent = (lang === "pt" && dict.pt[key]) ? dict.pt[key] : originals[key];
+  });
+  document.getElementById("lang-en").setAttribute("aria-pressed", lang === "en" ? "true" : "false");
+  document.getElementById("lang-pt").setAttribute("aria-pressed", lang === "pt" ? "true" : "false");
+  document.title = lang === "pt" ? "Christian de Andrade — Desenvolvedor Backend Java" : "Christian de Andrade — Backend Java Developer";
+}
+document.getElementById("lang-en").addEventListener("click", function(){ setLang("en"); });
+document.getElementById("lang-pt").addEventListener("click", function(){ setLang("pt"); });
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
 </body>
-
 </html>
